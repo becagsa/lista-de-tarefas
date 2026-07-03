@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <h1>TaskFlow</h1>
+      <p>Organize suas tarefas</p>
+    </header>
+
+    <div class="input-area">
+      <input id="taskInput" type="text" placeholder="Nova tarefa..." />
+      <input id="taskDate" type="date" />
+      <input id="taskTime" type="time" />
+      <button id="addBtn">Adicionar</button>
+    </div>
+
+    <div class="tabs">
+      <button id="tabPending" class="active">Pendentes</button>
+      <button id="tabDone">Concluídas</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

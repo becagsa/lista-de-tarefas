@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #3b82f6;
+  color: white;
+}
+
+/* CAIXA PRINCIPAL MAIOR */
+.app {
+  width: 100%;
+  max-width: 720px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  padding: 36px;
+  border-radius: 18px;
+  overflow: hidden; /* evita qualquer “escape” visual */
+}
+
+/* TÍTULO */
+header {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+header h1 {
+  font-size: 44px;
+}
+
+header p {
+  font-size: 18px;
+  opacity: 0.9;
+  margin-top: 6px;
+}
+
+/* INPUT AREA CORRIGIDA (SEM ESTOURAR) */
+.input-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* INPUT FLEXÍVEL */
+input {
+  flex: 1;
+  min-width: 160px;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 17px;
+}
+
+/* BOTÃO NUNCA SAI DA CAIXA */
+button {
+  padding: 14px 18px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* ABAS */
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.tabs button.active {
+  background: white;
+  color: #3b82f6;
+}
+
+/* LISTA */
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ITEM */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* TEXTO */
+.task-text {
+  font-size: 18px;
+  color: white;
+}
+
+/* DATA */
+.task-date {
+  font-size: 14px;
+  opacity: 0.85;
+  color: white;
+}
+
+/* CONCLUÍDAS */
+li.done {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+li.done .task-text {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/* INFO */
+.task-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* AÇÕES */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 7px 10px;
+  font-size: 13px;
+}
